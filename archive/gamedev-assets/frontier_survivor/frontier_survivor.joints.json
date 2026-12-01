@@ -1,0 +1,22 @@
+{
+  "comment": "Overgrown Frontier male survivor skeleton, 1.80 m tall. Blender space after clean_asset.py: Z up, feet at Z=0, faces -Y, left side +X. Measured from frontier_survivor_ortho.png and SLICE bounds.",
+  "bones": [
+    {"name": "root",       "parent": null,         "head": [0, 0, 0],             "tail": [0, 0.22, 0], "deform": false},
+    {"name": "pelvis",     "parent": "root",       "head": [0, -0.09, 0.86],      "tail": [0, -0.10, 1.00]},
+    {"name": "spine_01",   "parent": "pelvis",     "head": [0, -0.10, 1.00],      "tail": [0, -0.11, 1.16]},
+    {"name": "spine_02",   "parent": "spine_01",   "head": [0, -0.11, 1.16],      "tail": [0, -0.11, 1.33]},
+    {"name": "spine_03",   "parent": "spine_02",   "head": [0, -0.11, 1.33],      "tail": [0, -0.12, 1.48]},
+    {"name": "neck",       "parent": "spine_03",   "head": [0, -0.12, 1.48],      "tail": [0, -0.13, 1.57]},
+    {"name": "head",       "parent": "neck",       "head": [0, -0.13, 1.57],      "tail": [0, -0.13, 1.78]},
+
+    {"name": "clavicle.L", "parent": "spine_03",   "head": [0.04, -0.11, 1.43],   "tail": [0.20, -0.10, 1.42], "mirror": true},
+    {"name": "upperarm.L", "parent": "clavicle.L", "head": [0.20, -0.10, 1.42],   "tail": [0.29, -0.10, 1.15], "mirror": true},
+    {"name": "forearm.L",  "parent": "upperarm.L", "head": [0.29, -0.10, 1.15],   "tail": [0.37, -0.14, 0.92], "mirror": true},
+    {"name": "hand.L",     "parent": "forearm.L",  "head": [0.37, -0.14, 0.92],   "tail": [0.39, -0.15, 0.78], "mirror": true},
+
+    {"name": "thigh.L",    "parent": "pelvis",     "head": [0.11, -0.09, 0.87],   "tail": [0.13, -0.10, 0.48], "mirror": true},
+    {"name": "shin.L",     "parent": "thigh.L",    "head": [0.13, -0.10, 0.48],   "tail": [0.15, -0.06, 0.11], "mirror": true},
+    {"name": "foot.L",     "parent": "shin.L",     "head": [0.15, -0.06, 0.11],   "tail": [0.16, -0.17, 0.04], "mirror": true},
+    {"name": "toe.L",      "parent": "foot.L",     "head": [0.16, -0.17, 0.04],   "tail": [0.17, -0.24, 0.03], "mirror": true}
+  ]
+}
